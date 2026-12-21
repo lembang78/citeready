@@ -13,4 +13,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://lembang78.github.io/citeready/sitemap.xml
+Sitemap: https://citeready.my.id/sitemap.xml
