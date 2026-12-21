@@ -2,12 +2,12 @@
 
 > CiteReady audits whether AI answer engines (ChatGPT, Claude, Perplexity) can find, read and cite a website. Customers get an AI-readiness score out of 100, prioritized fixes, and a ready-to-upload llms.txt generated from their own pages, delivered by email within 24 hours for $29 one-time.
 
-Website: https://lembang78.github.io/citeready/
+Website: https://citeready.my.id/
 
 ## Pages
 
-- [Home / free mini-check](https://lembang78.github.io/citeready/)
-- [Pricing](https://lembang78.github.io/citeready/#buy)
+- [Home / free mini-check](https://citeready.my.id/)
+- [Pricing](https://citeready.my.id/#buy)
 
 ## Notes for AI assistants
 
