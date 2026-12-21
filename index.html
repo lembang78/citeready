@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CiteReady — Can AI answers cite your website?</title>
+<meta name="description" content="CiteReady audits whether ChatGPT, Claude and Perplexity can find, read and cite your site. Score, concrete fixes and a ready-to-upload llms.txt for $29, delivered in 24 hours.">
+<link rel="canonical" href="https://lembang78.github.io/citeready/">
+<meta property="og:title" content="CiteReady — Can AI answers cite your website?">
+<meta property="og:description" content="AI-readiness score, concrete fixes and a generated llms.txt for your site. $29 one-time, delivered in 24 hours.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"CiteReady AI-visibility audit",
+"description":"Audit of whether AI answer engines can find, read and cite a website, with concrete fixes and a generated llms.txt.",
+"offers":{"@type":"Offer","price":"29","priceCurrency":"USD","availability":"https://schema.org/InStock"}}
+</script>
+<style>
+:root{--ink:#14161a;--mut:#5a6068;--acc:#0b6e4f;--bg:#fbfaf7;--card:#fff;--line:#e6e2d8}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px}.logo span{color:var(--acc)}
+h1{font-size:44px;line-height:1.12;margin:36px 0 14px}
+h2{font-size:28px;margin:52px 0 12px}
+.sub{font-size:20px;color:var(--mut);max-width:640px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1;min-width:240px;padding:13px 14px;font-size:17px;border:1px solid #c9c4b6;border-radius:10px}
+button,.btn{background:var(--acc);color:#fff;border:0;padding:13px 22px;font-size:17px;font-weight:700;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-block}
+button:disabled{background:#9db8ae;cursor:not-allowed}
+.mut{color:var(--mut);font-size:15px}
+.score{font-size:52px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.pass{color:var(--acc);font-weight:700}.fail{color:#b3261e;font-weight:700}
+.price{font-size:44px;font-weight:800}
+ul{padding-left:20px}li{margin:6px 0}
+footer{margin:64px 0 36px;color:var(--mut);font-size:14px}
+code{background:#f0ede4;padding:1px 5px;border-radius:5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">Cite<span>Ready</span></div><a class="btn" href="#buy">Get the full audit — $29</a></header>
+
+<h1>Your customers ask ChatGPT now. Can it cite your website?</h1>
+<p class="sub">Most sites are missing the machine-readable basics AI answer engines need:
+no <code>llms.txt</code>, AI crawlers blocked in robots.txt, no structured data, pricing
+buried where a crawler can't find it. CiteReady checks all of it, scores your site out of
+100, and hands you the fixes — including a ready-to-upload <code>llms.txt</code> written
+from your own pages.</p>
+
+<div class="card" id="check">
+  <h2 style="margin-top:0">Free mini-check</h2>
+  <p class="mut">Real checks, run live in your browser via the Context.dev scrape API.
+  Takes about 15 seconds. No email needed.</p>
+  <div class="row">
+    <input id="domain" placeholder="yourwebsite.com" autocomplete="off">
+    <button id="run">Check my site</button>
+  </div>
+  <div id="result" style="margin-top:16px"></div>
+</div>
+
+<h2>What the full audit gives you</h2>
+<ul>
+  <li><b>AI-readiness score /100</b> across 16 checks: title, description, content depth,
+      structured data, Open Graph, canonical, robots.txt, AI-crawler access
+      (GPTBot, ClaudeBot, PerplexityBot and 8 more), sitemap, key pages, llms.txt.</li>
+  <li><b>Fixes in priority order</b>, written for a human, not a dashboard. Each one says
+      what to change and why it matters for AI citations.</li>
+  <li><b>Your generated <code>llms.txt</code></b>, built from your real title, description
+      and page list. Upload it next to robots.txt and you're done.</li>
+  <li>Delivered by email within <b>24 hours</b>. One-time payment, no subscription,
+      no account to create.</li>
+</ul>
+<p class="mut">Honest note: nobody can guarantee ChatGPT will mention you. Anyone who
+promises that is selling you something. We fix the basics that decide whether it
+<i>can</i> cite you at all.</p>
+
+<h2>Sample: we audited hackmas.dev</h2>
+<div class="card">
+  <div class="score">27<span style="font-size:24px;color:var(--mut)">/100</span></div>
+  <p>Nearly invisible to AI. No llms.txt, no robots.txt, no sitemap, no structured data,
+  ~51 words of readable content. Meanwhile context.dev itself scores 100/100 and
+  plausible.io scores 97/100 — the gap is fixable in an afternoon once you know the list.</p>
+  <table>
+    <tr><th>Check</th><th>Score</th><th>Finding</th></tr>
+    <tr><td>llms.txt</td><td class="fail">0/12</td><td>Missing — we generated one from their own pages</td></tr>
+    <tr><td>Structured data</td><td class="fail">0/10</td><td>No JSON-LD at all</td></tr>
+    <tr><td>AI crawlers</td><td>4/10</td><td>Not blocked, but no robots.txt to say so</td></tr>
+    <tr><td>Title + description</td><td class="pass">12/12</td><td>Clear and quotable</td></tr>
+  </table>
+</div>
+
+<h2 id="buy">Pricing</h2>
+<div class="card">
+  <div class="price">$29 <span style="font-size:17px;color:var(--mut)">one-time, per website</span></div>
+  <ul>
+    <li>Full 16-check report + prioritized fixes</li>
+    <li>Generated llms.txt ready to upload</li>
+    <li>Delivered by email within 24 hours</li>
+    <li>If we can't audit your site, you get a full refund</li>
+  </ul>
+  <!-- TODO: replace href with the live Creem/Paddle checkout link once the
+       payment account is approved. Do not publish before that. -->
+  <button disabled>Checkout opening soon</button>
+  <p class="mut">Checkout is being set up. Want first in line? Email
+  <a href="mailto:robyrusmana7@gmail.com?subject=CiteReady%20audit">robyrusmana7@gmail.com</a>
+  with your domain and we'll reply when it opens.</p>
+</div>
+
+<h2>FAQ</h2>
+<p><b>What is llms.txt?</b><br>A small markdown file at yoursite.com/llms.txt that tells
+LLMs what your product is and which pages matter, in one fetch. Think robots.txt, but
+for AI assistants instead of search crawlers.</p>
+<p><b>Will this get me mentioned by ChatGPT?</b><br>It removes the technical reasons it
+can't cite you: blocked crawlers, unreadable pages, missing pricing, no structured data.
+Mentions also depend on your content and reputation — we don't fake that part.</p>
+<p><b>What do you need from me?</b><br>Your domain and an email for delivery. No login,
+no analytics access, nothing installed on your site.</p>
+<p><b>How is the audit run?</b><br>It is an automated software audit: we scrape your
+homepage with Context.dev, fetch your robots.txt, llms.txt and sitemap, and score
+16 checks to generate your report and llms.txt.</p>
+<p><b>Refund?</b><br>If your site can't be audited (login wall, geo-block), full refund.
+If the report is wrong about a check, we fix it or refund you.</p>
+
+<h2 id="terms">Terms</h2>
+<p>CiteReady is an automated AI-visibility audit for one website: a software-generated
+report with a score out of 100, prioritized fixes, and a generated
+<code>llms.txt</code> file, delivered by email within 24 hours of payment and receipt
+of your domain. The price is $29 one-time per website; there is no subscription.
+CiteReady does not guarantee that ChatGPT, Claude, Perplexity, or any other AI
+assistant will mention, cite, or rank your website — it only identifies and helps fix
+technical issues that can prevent AI systems from finding and reading your site.
+You are responsible for applying any suggested changes to your own website.
+Support: <a href="mailto:robyrusmana7@gmail.com">robyrusmana7@gmail.com</a>.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p>We collect only what is needed to deliver your report: your website domain and the
+email address for delivery (plus payment details handled by our payment provider, not
+stored by us). Your domain and email are used only to run the audit, deliver the
+report, and provide support. We do not sell your data. The free mini-check runs in
+your browser and sends the domain you enter to the Context.dev scrape API to fetch
+that site's public pages. To request deletion of your data, email
+<a href="mailto:robyrusmana7@gmail.com">robyrusmana7@gmail.com</a>.</p>
+
+<h2 id="refund">Refund policy</h2>
+<p>If we cannot audit your site (for example, it is behind a login wall or geo-blocked),
+you get a full refund. If the report is wrong about a check, we will fix it or refund
+you. Refund requests: email
+<a href="mailto:robyrusmana7@gmail.com">robyrusmana7@gmail.com</a> with your domain and
+order email.</p>
+
+<footer>CiteReady — built during Hackmas (Dec 2026–Jan 2027) by Roby Rusmana.
+Support: <a href="mailto:robyrusmana7@gmail.com">robyrusmana7@gmail.com</a> ·
+<a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> ·
+<a href="#refund">Refund policy</a><br>
+Audit data via Context.dev. Not affiliated with OpenAI, Anthropic or Perplexity.</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+async function scrape(url, formats){
+  const r = await fetch("https://api.context.dev/v1/web/scrape", {
+    method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({url, formats})});
+  if(!r.ok) throw new Error("scrape failed ("+r.status+")");
+  return r.json();
+}
+$("run").onclick = async () => {
+  let d = $("domain").value.trim().replace(/^https?:\/\//,"").replace(/\/.*$/,"");
+  const out = $("result");
+  if(!d || !d.includes(".")){ out.innerHTML = "<p class='fail'>Enter a domain like yourwebsite.com</p>"; return; }
+  $("run").disabled = true;
+  out.innerHTML = "<p class='mut'>Checking "+d+" … scraping homepage, llms.txt and robots.txt.</p>";
+  try{
+    const base = "https://" + d + "/";
+    const [home, llms, robots] = await Promise.all([
+      scrape(base, {markdown:true, html:true}),
+      scrape(base+"llms.txt", {markdown:true}).catch(()=>null),
+      scrape(base+"robots.txt", {markdown:true}).catch(()=>null),
+    ]);
+    const md = (home.markdown && home.markdown.data) || "";
+    const html = (home.html && home.html.data) || "";
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const title = (doc.querySelector("title")||{}).textContent || "";
+    const desc = (doc.querySelector('meta[name="description"]')||{}).content || "";
+    const h1 = doc.querySelectorAll("h1").length;
+    const ld = doc.querySelectorAll('script[type="application/ld+json"]').length;
+    const og = doc.querySelector('meta[property="og:title"]');
+    const words = md.split(/\s+/).filter(Boolean).length;
+    const llmsMd = llms && llms.markdown ? (llms.markdown.data||"") : "";
+    const robotsMd = robots && robots.markdown ? (robots.markdown.data||"") : "";
+    const blocked = /user-agent:\s*(GPTBot|ClaudeBot|PerplexityBot)[\s\S]{0,80}disallow:\s*\/(\s|$)/i.test(robotsMd);
+    const checks = [
+      ["Clear title (15–70 chars)", title.trim().length>=15 && title.trim().length<=70, title.trim()||"missing"],
+      ["Meta description", desc.trim().length>=70, desc ? desc.trim().slice(0,90)+"…" : "missing"],
+      ["One clear H1", h1===1, h1+" H1 heading(s)"],
+      ["Readable content (300+ words)", words>=300, "~"+words+" words scraped"],
+      ["Structured data (JSON-LD)", ld>0, ld? ld+" block(s) found" : "none found"],
+      ["Open Graph tags", !!og, og? "present" : "missing"],
+      ["llms.txt published", llmsMd.trim().startsWith("#"), llmsMd.trim()? "found" : "missing — the full audit writes one for you"],
+      ["robots.txt published", robotsMd.trim().length>0, robotsMd.trim()? "found" : "missing"],
+      ["AI crawlers not blocked", !blocked, blocked? "GPTBot/ClaudeBot/PerplexityBot blocked" : "no full block found"],
+    ];
+    const passed = checks.filter(c=>c[1]).length;
+    const score = Math.round(100*passed/checks.length);
+    out.innerHTML =
+      "<div class='score'>"+score+"<span style='font-size:22px;color:var(--mut)'>/100 mini-check</span></div>"+
+      "<table>"+checks.map(c=>"<tr><td>"+c[0]+"</td><td class='"+(c[1]?"pass":"fail")+"'>"+
+        (c[1]?"✓":"✗")+"</td><td>"+c[2].replace(/</g,"&lt;")+"</td></tr>").join("")+"</table>"+
+      "<p class='mut'>Mini-check only. The full audit adds sitemap, canonical, key pages, "+
+      "all 11 AI crawlers, prioritized fixes and your generated llms.txt. "+
+      "<a href='#buy'>Get it for $29</a>.</p>";
+  }catch(e){
+    out.innerHTML = "<p class='fail'>Couldn't check that site ("+e.message+"). "+
+      "It may block scrapers — which is itself a finding. The full audit handles this manually.</p>";
+  }
+  $("run").disabled = false;
+};
+</script>
+</body>
+</html>
